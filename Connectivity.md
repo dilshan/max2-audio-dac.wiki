@@ -1,0 +1,18 @@
+This page describes the functionality of each header in the DAC module PCB. When setting up the connections, always make sure to disconnect power to DAC module PCB. 
+
+In the given PCB design, all the header connections start with the letter **J**.
+
+### _J1_: I2S input header
+
+This header is used to establish an _I2S_ connection with the host device/board. 
+
+![I2S header](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/pinheader.svg)
+
+ - **MUTE**: Set this pin to _HIGH_ or _open_ to mute the AF output lines of the DAC module. To get the AF output, set this pin to _LOW_.
+ - **BCLK**: I2S bit clock input. 
+ - **WCLK**: I2S frame sync (left-right clock) input. 
+ - **DATA**: I2S serial data input.
+
+Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
+
+![RPi3 connection with J1](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-connection_bb.jpg)
