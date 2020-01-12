@@ -16,3 +16,11 @@ This header is used to establish an _I2S_ connection with the host device/board.
 Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 
 ![RPi3 connection with J1](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-connection_bb2.jpg)
+
+| Name | Raspberry Pi Pin    | DAC J1 header pin |
+|------|---------------------|-------------------|
+| MUTE | GND (6, 9, 14, 20)  | 1                 |
+| BCLK | GPIO18 (12)         | 3                 |
+| WCLK | GPIO 19 (35)        | 5                 |
+| DATA | GPIO 21 (40)        | 7                 |
+| GND  | GND (39, 34, 30)    | 2, 4, 6, 8        |
