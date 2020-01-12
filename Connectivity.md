@@ -12,6 +12,7 @@ This header is used to establish an _I2S_ connection with the host device/board.
  - **BCLK**: I2S bit clock input. 
  - **WCLK**: I2S frame sync (left-right clock) input. 
  - **DATA**: I2S serial data input.
+ - **GND**: Ground.
 
 Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 
