@@ -2,10 +2,10 @@ This page describes the functionality of each header in the DAC module PCB. When
 
 In the given PCB design, all the header connections start with the letter **J**.
 
- - J1 - I2S input header
- - J2 - JTAG header
- - J3 - Audio output
- - J4 - DC-IN
+ - [J1 - I2S input header](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j1-i2s-input-header)
+ - [J2 - JTAG header](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j2-jtag-header)
+ - [J3 - Audio output](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j3-audio-output)
+ - [J4 - DC-IN](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j4-dc-in)
 
 ### _J1_: I2S input header
 
