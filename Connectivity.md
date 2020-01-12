@@ -31,3 +31,7 @@ Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 Port to attach FPGA download cable to the system. For more details refer [Intel FPGA Download Cable II User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_usb_blstr_II_cable.pdf).
 
 ![JTAG header](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/pinheader2.svg)
+
+### _J3_: Audio output
+
+This pin header can use to get the stereo AF output signal from DAC. The layout of this header is compatible with _[MPC audio output specifications](https://www.epanorama.net/documents/pc/cdrom_audio_wire.html)_ (standard _CD-ROM audio output interface_). This connector can directly connect with a headphone or AF power amplifier. 
