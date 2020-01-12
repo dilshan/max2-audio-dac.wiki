@@ -25,3 +25,9 @@ Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 | WCLK | GPIO 19 (35)        | 5                 |
 | DATA | GPIO 21 (40)        | 7                 |
 | GND  | GND (39, 34, 30)    | 2, 4, 6, 8        |
+
+### _J2_: JTAG header
+
+Port to attach FPGA download cable to the system. For more details refer [Intel FPGA Download Cable II User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_usb_blstr_II_cable.pdf).
+
+![JTAG header](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/pinheader2.svg)
