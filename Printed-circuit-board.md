@@ -17,6 +17,8 @@ The parameters which we used to manufacture the PCB is in the below table:
 
 **Front view:**
 
-
+![Front side of the PCB](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/max2-pcb-front.jpg)
 
 **Back view:**
+
+![Back side of the PCB](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/max2-pcb-back.jpg)
