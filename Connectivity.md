@@ -2,6 +2,11 @@ This page describes the functionality of each header in the DAC module PCB. When
 
 In the given PCB design, all the header connections start with the letter **J**.
 
+ - J1 - I2S input header
+ - J2 - JTAG header
+ - J3 - Audio output
+ - J4 - DC-IN
+
 ### _J1_: I2S input header
 
 This header is used to establish an _I2S_ connection with the host device/board. 
