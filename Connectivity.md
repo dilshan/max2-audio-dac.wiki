@@ -35,3 +35,7 @@ Port to attach FPGA download cable to the system. For more details refer [Intel 
 ### _J3_: Audio output
 
 This pin header can use to get the stereo AF output signal from DAC. The layout of this header is compatible with _[MPC audio output specifications](https://www.epanorama.net/documents/pc/cdrom_audio_wire.html)_ (standard _CD-ROM audio output interface_). This connector can directly connect with a headphone or AF power amplifier. 
+
+### _J4_: DC-IN
+
+Power supply connector. The recommended supply voltage range for this DAC is 5V to 8V. 
