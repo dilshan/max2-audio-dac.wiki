@@ -15,4 +15,4 @@ This header is used to establish an _I2S_ connection with the host device/board.
 
 Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 
-![RPi3 connection with J1](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-connection_bb.jpg)
+![RPi3 connection with J1](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-connection_bb2.jpg)
