@@ -26,3 +26,15 @@ The following tables contain components needed to assemble the DAC module. To ov
 | J2                                                                                                                                                                                                                                                                 | 2.54mm - 2x5 Pin vertical pin header | 1        |                                        |
 | J3                                                                                                                                                                                                                                                                 | 2.54mm - 4 Pin vertical pin header   | 1        |                                        |
 | J4                                                                                                                                                                                                                                                                 | 2.54mm - 2 Pin vertical pin header   | 1        |                                        |
+
+## Semiconductor components
+
+This section contains a list of semiconductor components used in the DAC module.
+
+| Reference designator | Value        | Quantity | Package  | Datasheet                                                               |
+|----------------------|--------------|----------|----------|-------------------------------------------------------------------------|
+| U1                   | EPM240T100C5 | 1        | LQFP-100 | http://datasheet.octopart.com/EPM240T100C5-Altera-datasheet-7547324.pdf |
+| U2                   | MCP602       | 1        | SOP-8    | http://ww1.microchip.com/downloads/en/DeviceDoc/21314g.pdf              |
+| U3                   | LM1117-3.3   | 1        | SOT-223  | http://www.ti.com/lit/ds/symlink/lm1117.pdf                             |
+| D1                   | SMD Red LED  | 1        | 0805     |                                                                         |
+| D2                   | SS14         | 1        | DO-214AC | http://www.vishay.com/docs/88746/ss12.pdf                               |
