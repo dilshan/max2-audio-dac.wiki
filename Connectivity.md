@@ -1,4 +1,4 @@
-This page describes the functionality of each header in the DAC module PCB. When setting up the connections, always make sure to disconnect power to DAC module PCB. 
+This page describes the functionality of each header in the DAC module PCB. When setting up the connections, always make sure to disconnect power to DAC module PCB.
 
 In the given PCB design, all the header connections start with the letter **J**.
 
@@ -30,6 +30,8 @@ Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 | WCLK | GPIO 19 (35)        | 5                 |
 | DATA | GPIO 21 (40)        | 7                 |
 | GND  | GND (39, 34, 30)    | 2, 4, 6, 8        |
+
+**NOTE:** Applying voltages higher than 3.3V to this port could damage the board.
 
 ### _J2_: JTAG header
 
