@@ -1,3 +1,3 @@
-This section of the documentation describes how to configure the DAC module in the Raspbian operating system. The steps mentioned below are tested on _Raspberry Pi 3 Model B+_ with _Raspbian Buster_ (_2019-07-10_) release.
+This section of the documentation describes how to configure the DAC module in the _Raspbian_ operating system. The steps mentioned below are tested on _Raspberry Pi 3 Model B+_ with _Raspbian Buster_ (_2019-07-10_) release.
 
-Before continuing these steps make sure that the _J1_ port is connected to Raspberry Pi and the DAC module is powered on. The connection layout for Raspberry Pi is illustrated and described in the [Connectivity](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity) page of this documentation.
+Before continuing these steps make sure that the _J1_ port is connected to Raspberry Pi and the DAC module is powered on. The connection layout for _Raspberry Pi_ is illustrated and described in the [Connectivity](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity) page of this documentation.
