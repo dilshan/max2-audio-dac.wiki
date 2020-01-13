@@ -9,7 +9,7 @@ In the given PCB design, all the header connections start with the letter **J**.
 
 ### _J1_: I2S input header
 
-This header is used to establish an _I2S_ connection with the host device/board. 
+This header is used to establish an _I2S_ connection with the host device/board. The maximum allowed voltage for this port is 3.3V, applying voltages higher than 3.3V could damage the board.
 
 ![I2S header](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/pinheader.svg)
 
@@ -30,8 +30,6 @@ Following diagram illustrates wiring layout for J1 with Raspberry Pi 3 board:
 | WCLK | GPIO 19 (35)        | 5                 |
 | DATA | GPIO 21 (40)        | 7                 |
 | GND  | GND (39, 34, 30)    | 2, 4, 6, 8        |
-
-**NOTE:** Applying voltages higher than 3.3V to this port could damage the board.
 
 ### _J2_: JTAG header
 
