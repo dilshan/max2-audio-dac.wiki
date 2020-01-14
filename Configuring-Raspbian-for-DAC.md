@@ -21,3 +21,14 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 `blacklist snd_bcm2835`
 
 7. To control the output volume, create [_Alsa softvol_](https://alsa.opensrc.org/How_to_use_softvol_to_control_the_master_volume) device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
+
+8. After the above changes restart the Raspberry Pi. In next boot, the DAC is listed at the audio section as follows:
+
+9. You can also check the device availability with the following command:
+
+`aplay -l`
+
+`**** List of PLAYBACK Hardware Devices ****
+card 0: Board [MAX2 DAC Board], device 0: bcm2835-i2s-pcm1794a-hifi pcm1794a_codec-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0`
