@@ -7,3 +7,17 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 3. To update the "_max3-dac-overlay.dtbo_" file, issue the following command:
 
 `dtc -@ -H epapr -O dtb -o max3-dac-overlay.dtbo -Wno-unit_address_vs_reg max3-dac-overlay.dts`
+
+4. Copy updated "_max3-dac-overlay.dtbo_" file into "_/boot/overlays/_" directory with following command:
+
+`sudo cp ./max3-dac-overlay.dtbo /boot/overlays/`
+
+5. Open "_/boot/config.txt_" file using preferred text file editor and add the following line to the bottom of the file:
+
+`dtoverlay=max3-dac-overlay`
+
+6. To disable the Raspberry Pi's built-in audio devices create "_alsa-blacklist.conf_" file in "_/etc/modprobe.d_" directory with the following entry:
+
+`blacklist snd_bcm2835`
+
+7. To control the output volume, create _Alsa softvol_ device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
