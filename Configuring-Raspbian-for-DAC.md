@@ -28,7 +28,7 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 
 `aplay -l`
 
-`**** List of PLAYBACK Hardware Devices ****`
-`card 0: Board [MAX2 DAC Board], device 0: bcm2835-i2s-pcm1794a-hifi pcm1794a_codec-0 []`
-`  Subdevices: 1/1`
-`  Subdevice #0: subdevice #0`
+```**** List of PLAYBACK Hardware Devices ****
+card 0: Board [MAX2 DAC Board], device 0: bcm2835-i2s-pcm1794a-hifi pcm1794a_codec-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0```
