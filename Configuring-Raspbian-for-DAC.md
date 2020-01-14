@@ -20,4 +20,4 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 
 `blacklist snd_bcm2835`
 
-7. To control the output volume, create _Alsa softvol_ device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
+7. To control the output volume, create [_Alsa softvol_](https://alsa.opensrc.org/How_to_use_softvol_to_control_the_master_volume) device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
