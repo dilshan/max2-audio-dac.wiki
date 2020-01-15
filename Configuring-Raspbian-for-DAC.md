@@ -20,7 +20,7 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 
 `blacklist snd_bcm2835`
 
-7. To control the output volume, create [_Alsa softvol_](https://alsa.opensrc.org/How_to_use_softvol_to_control_the_master_volume) device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
+7. To control the output volume, create [_ALSA softvol_](https://alsa.opensrc.org/How_to_use_softvol_to_control_the_master_volume) device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
 
 ![softvol configuration file](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-asoundrc.jpg)
 
@@ -43,3 +43,5 @@ To test the specific frequency use following parameters with _speaker-test_:
 `speaker-test -c2 -t sine -X -f 500`
 
 In the above command specify the required frequency into _-f_ option.
+
+To play audio stream or MP3 clip use _mpg123_ or any [ALSA driver compatible application](https://www.alsa-project.org/wiki/Applications).
