@@ -5,3 +5,4 @@
 - _Verification module for PT8211 DAC_ (2019, August 07). Retrieved January 15, 2020, from http://jayakody2000lk.blogspot.com/2019/08/verification-module-for-pt8211-dac.html
 - _Simple I2S stereo decoder with amplifier_ (2019, January 21). Retrieved January 15, 2020, from http://jayakody2000lk.blogspot.com/2019/01/simple-i2s-stereo-decoder-with-amplifier.html
 - _Adafruit MAX98357 I2S Class-D Mono Amp - Raspberry Pi Setup_ (2016, May 23). Retrieved November 21, 2019, from https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/raspberry-pi-usage
+- Texas Instruments (2006) _PCM1794 - 24 BIT,192 kHz SAMPLING, ADVANCED SEGMENT, AUDIO STEREO DIGITAL TO ANALOG CONVERTER_. Retrieved November 18, 2019, from http://www.ti.com/lit/ds/symlink/pcm1794.pdf
