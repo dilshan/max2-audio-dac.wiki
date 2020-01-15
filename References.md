@@ -7,3 +7,5 @@
 - _Adafruit MAX98357 I2S Class-D Mono Amp - Raspberry Pi Setup_ (2016, May 23). Retrieved November 21, 2019, from https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/raspberry-pi-usage
 - Texas Instruments (2006) _PCM1794 - 24 BIT,192 kHz SAMPLING, ADVANCED SEGMENT, AUDIO STEREO DIGITAL TO ANALOG CONVERTER_. Retrieved November 18, 2019, from http://www.ti.com/lit/ds/symlink/pcm1794.pdf
 - Princeton Technology Corporation (2006) _PT8211 - 16 Bit Digital to Analog Converter_. Retrieved November 18, 2019, from http://www.ti.com/lit/ds/symlink/pcm1794.pdf
+- Intel (2009) _MAX II Device Handbook_. Retrieved November 14, 2019, from https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/max2/max2_mii5v1.pdf
+- Philips Semiconductors (1996) _I2S bus specification_. Retrieved November 15, 2019, from https://www.sparkfun.com/datasheets/BreakoutBoards/I2SBUS.pdf
