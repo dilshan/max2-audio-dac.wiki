@@ -5,5 +5,6 @@
 - [Connectivity](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity)
 - [Configuring Raspbian for DAC](https://github.com/dilshan/max2-audio-dac/wiki/Configuring-Raspbian-for-DAC)
 - [Schematic](https://github.com/dilshan/max2-audio-dac/blob/master/design/schematic.pdf)
+- [References](https://github.com/dilshan/max2-audio-dac/wiki/References)
 - [Issues](https://github.com/dilshan/max2-audio-dac/issues)
 - [Licenses](https://github.com/dilshan/max2-audio-dac/wiki/Licenses)
