@@ -8,4 +8,4 @@ As a next step, power on the board with 5V PSU and program the _U1_ CPLD. The pr
 
 After finishing all alignments attach oscilloscope or frequency counter to PIN 12 of _U1_ (EPM240T100C5) and check for 50MHz clock. This clocking signal is essential to run the DAC process. 
 
-Now the board is ready to connect with Raspberry Pi board. Refer [Connectivity](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity) section of this documentation for more details. 
+If all the above steps are completed, the DAC board is ready to connect with Raspberry Pi. Refer [Connectivity](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity) section of this documentation for more details. 
