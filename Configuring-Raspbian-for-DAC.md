@@ -22,13 +22,24 @@ Before continuing these steps make sure that the **J1** port is connected to Ras
 
 7. To control the output volume, create [_Alsa softvol_](https://alsa.opensrc.org/How_to_use_softvol_to_control_the_master_volume) device configuration in the home directory (_/home/pi_) with the filename "_.asoundrc_" and copy all the contents of "[_asound.conf_](https://github.com/dilshan/max2-audio-dac/blob/master/RPi3-driver/asound.conf)" into that file.
 
-8. After the above changes restart the Raspberry Pi. In next boot, the DAC is listed at the audio section as follows:
+![softvol configuration file](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/rpi-asoundrc.jpg)
+
+8. After the above changes restart the Raspberry Pi. In next boot, the DAC is listed at the audio section as below:
+
+![MAX2 entry in Raspbian desktop](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/raspi-audio-devices-1.jpg)
 
 9. You can also check the device availability with the following command:
 
 `aplay -l`
 
-```**** List of PLAYBACK Hardware Devices ****
-card 0: Board [MAX2 DAC Board], device 0: bcm2835-i2s-pcm1794a-hifi pcm1794a_codec-0 []
-  Subdevices: 1/1
-  Subdevice #0: subdevice #0```
+![APLAY device list result](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/raspi-audio-devices-2.jpg)
+
+Now DAC board is identified by the system and ready to use. To test the output use _speaker-test_ with following parameters:
+
+`speaker-test -c2`
+
+To test the specific frequency use following parameters with _speaker-test_:
+
+`speaker-test -c2 -t sine -X -f 500`
+
+In the above command specify the required frequency into _-f_ option.
