@@ -7,6 +7,8 @@ In the given PCB design, all the header connections start with the letter **J**.
  - [J3 - Audio output](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j3-audio-output)
  - [J4 - DC-IN](https://github.com/dilshan/max2-audio-dac/wiki/Connectivity#j4-dc-in)
 
+![PCB connector layout](https://raw.githubusercontent.com/wiki/dilshan/max2-audio-dac/connectors2.svg)
+
 ### _J1_: I2S input header
 
 This header is used to establish an _I2S_ connection with the host device/board. The maximum allowed voltage for this port is 3.3V. Applying voltages higher than 3.3V could damage the DAC module.
