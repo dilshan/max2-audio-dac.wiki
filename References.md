@@ -1,7 +1,7 @@
 - _Discrete R2R DAC (part 1)_ (2019, January 25). Retrieved November 23, 2019, from http://audiophilediyer.com/diy-discrete-r2r-dac-part-1/
 - _Discrete R2R DAC (part 2)_ (2019, February 02). Retrieved November 23, 2019, from http://audiophilediyer.com/discrete-r2r-dac-part-2/
 - _Discrete R2R DAC (part 3)_ (2019, February 13). Retrieved November 23, 2019, from http://audiophilediyer.com/discrete-r2r-dac-part-3/
-- _Testing Audio_ (2020, Jaunary 11). Retrieved Jaunary 14, 2020 from https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/testing-audio
-- _Verification module for PT8211 DAC_ (2019, August 07). Retrieved Jaunary 15, 2020 from http://jayakody2000lk.blogspot.com/2019/08/verification-module-for-pt8211-dac.html
-- _Simple I2S stereo decoder with amplifier_ (2019, January 21). Retrieved Jaunary 15, from 2020 http://jayakody2000lk.blogspot.com/2019/01/simple-i2s-stereo-decoder-with-amplifier.html
-- _Adafruit MAX98357 I2S Class-D Mono Amp - Raspberry Pi Setup_ (2016, May 23). Retrieved November 21, from https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/raspberry-pi-usage
+- _Testing Audio_ (2020, January 11). Retrieved January 14, 2020, from https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/testing-audio
+- _Verification module for PT8211 DAC_ (2019, August 07). Retrieved January 15, 2020, from http://jayakody2000lk.blogspot.com/2019/08/verification-module-for-pt8211-dac.html
+- _Simple I2S stereo decoder with amplifier_ (2019, January 21). Retrieved January 15, 2020, from http://jayakody2000lk.blogspot.com/2019/01/simple-i2s-stereo-decoder-with-amplifier.html
+- _Adafruit MAX98357 I2S Class-D Mono Amp - Raspberry Pi Setup_ (2016, May 23). Retrieved November 21, 2019, from https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/raspberry-pi-usage
