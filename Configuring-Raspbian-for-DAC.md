@@ -44,4 +44,4 @@ To test the specific frequency use following parameters with _speaker-test_:
 
 In the above command specify the required frequency into _-f_ option.
 
-To play an audio stream or MP3 clip use _mpg123_ or any [ALSA driver compatible application](https://www.alsa-project.org/wiki/Applications).
+To play an audio stream or MP3 clip uses _mpg123_ or any [ALSA driver compatible application](https://www.alsa-project.org/wiki/Applications).
